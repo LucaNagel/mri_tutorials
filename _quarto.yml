@@ -2,7 +2,7 @@ project:
   type: website
 
 website:
-  title: "mri_tutorials"
+  title: "MRI Simulations and Tutorials"
   navbar:
     left:
       - href: index.qmd
@@ -17,5 +17,16 @@ format:
     css: styles.css
     toc: true
 
+live:
+  packages:
+    - numpy
+    - matplotlib
+    - scipy
+    - ipywidgets # for interactive plots
 
 
+filters:
+  - live
+
+# Quarto using this as default engine for R markdown files
+engine: jupyter
